@@ -1,3 +1,7 @@
+## Hero Image
+
+Some text
+
 ## Main Content
 
 Some text
